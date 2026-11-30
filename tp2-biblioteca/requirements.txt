@@ -1,0 +1,7 @@
+fastapi==0.165.0
+sqlmodel==0.0.50
+python-dotenv==1.2.1
+uvicorn==0.54.0
+pytest==9.2.0
+pytest-cov==7.1.0
+httpx2==2.16.2
